@@ -42,13 +42,13 @@ console.log(personalMovieDB);
 
 const lines = 5;
 let result = ' ';
-for (let i = 0; i <= lines; i++){
+for (let i = 1; i <= lines+1; i++){
     for (let j = 0; j < i * 2 - 1 ; j++){
         result += '*';
     }
     result += '\n';
-    for (let k = lines; k > i; k--){
-        result += ' ';
+    for (let k = 0; k >= i; k--){
+        result += '+';
     }
 }
 console.log(result)
